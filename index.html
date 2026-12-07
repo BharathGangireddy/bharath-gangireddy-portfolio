@@ -430,6 +430,16 @@
     margin-top: 2px;
   }
 
+  .exp-tech { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+  .exp-client {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin: -12px 0 20px;
+  }
+
   /* PROJECTS */
   #projects { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
   .projects-grid {
@@ -964,11 +974,29 @@
   </div>
   <div class="exp-card reveal">
     <div class="exp-meta">
+      <div class="exp-company">CONCENTRIX</div>
+      <div class="exp-duration">Present</div>
+    </div>
+    <div>
+      <h3 class="exp-role">Technical Support</h3>
+      <div class="exp-client">Client: Microsoft</div>
+      <ul class="exp-bullets">
+        <li>Providing technical support to Microsoft customers, troubleshooting and resolving issues across Office, Windows, and Azure.</li>
+      </ul>
+      <div class="exp-tech">
+        <span class="skill-tag">Microsoft Office</span>
+        <span class="skill-tag">Windows</span>
+        <span class="skill-tag">Azure</span>
+      </div>
+    </div>
+  </div>
+  <div class="exp-card reveal">
+    <div class="exp-meta">
       <div class="exp-company">VIRTUSA</div>
       <div class="exp-duration">Jan 2023 — Apr 2023</div>
     </div>
     <div>
-      <h3 class="exp-role">React Developer Intern</h3>
+      <h3 class="exp-role">Software Developer Intern</h3>
       <ul class="exp-bullets">
         <li>Assisted in building reusable React.js UI components as part of a team project, improving codebase maintainability and component reusability.</li>
         <li>Worked on connecting frontend components to REST APIs and handling responses using async/await, including loading states and error handling.</li>
