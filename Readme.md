@@ -46,7 +46,15 @@ Hi, I’m **Bharath Gangireddy** — a passionate **Full Stack Developer & Busin
 * Git & GitHub
 * Postman
 * Power BI
+* Microsoft Office, Windows & Azure (technical support)
 * ChatGPT / GitHub Copilot
+
+---
+
+## 💼 Experience
+
+* **Technical Support — Concentrix (Client: Microsoft)**, Aug 2026 – Present: Office, Windows & Azure
+* **Software Developer Intern — Virtusa**, Jan 2023 – Apr 2023: React.js, REST APIs, Git
 
 ---
 
