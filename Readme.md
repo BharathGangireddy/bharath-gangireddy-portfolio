@@ -54,7 +54,7 @@ Hi, I’m **Bharath Gangireddy** — a passionate **Full Stack Developer & Busin
 ## 💼 Experience
 
 * **Technical Support — Concentrix (Client: Microsoft)**, Aug 2026 – Present: Office, Windows & Azure
-* **Software Developer Intern — Virtusa**, Jan 2023 – Apr 2023: React.js, REST APIs, Git
+* **Software Developer Intern — Virtusa**, Jan 2024 – jun 2024: React.js, REST APIs, Git
 
 ---
 
